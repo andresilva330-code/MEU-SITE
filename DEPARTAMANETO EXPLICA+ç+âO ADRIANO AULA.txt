@@ -1,0 +1,3 @@
+-- ESQUEMA RELACIONAL:
+Empregado(Matricula, Nome, Salario, NUM_DEPTO).
+Tabela Departamento (NUM_DEPTO, Nome).

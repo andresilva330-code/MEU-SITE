@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.skills{
+    width: 90%;
+    max-width: 10px;
+    margin: auto;
+}
+
+header{
+    background-color: #0fddf8;
+    color: #014547;
+    padding: 8px;
+}
+
+header.skills{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+nav a{
+    color: #014547;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 5px;
+    transition: all 0,8s ease;
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color: #78ffe2;
+    background-color: rgb(0, 0, 0);
+    border-radius: 8px;
+}
+
+main{
+    padding: 20px;
+}
+
+section{
+    margin-bottom: 4px;
+}
+
+.imagem-trabalho{
+    margin-bottom: 30px;
+    width: 40%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.sobre{
+    background: #e2e8f0;
+    color: #014547;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.habilidades{
+    padding: 1%;
+    text-align: center;
+    background: #e2e8f0;
+    color: #014547;
+}
+
+.projetos{
+    padding: 1%;
+    text-align: center;
+    background: #0fddf8;
+    color: rgb(0, 0, 0);
+}
+
+article{
+        margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.projeto-1{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.projeto-2{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.contato{
+    padding: 40px;
+    background: #f1f5f9;
+    color: #014547;
+}
+
+form {
+    margin-top: 1rem;
+}
+
+label {
+    display: block;
+    font-weight: 500;
+    margin-top: 1rem;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 0.3rem;
+    border-radius: var(--borda-radius);
+    border: 2px solid #cbd5f5;
+    font-family: inherit;
+}
+
+footer{
+    text-align: center;
+    padding: 2rem;
+    color: #014547;
+    background: #e2e8f0;
+}
